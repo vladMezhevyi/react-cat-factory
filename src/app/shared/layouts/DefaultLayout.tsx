@@ -4,11 +4,10 @@ import Footer from "../components/Footer";
 
 export default function DefaultLayout() {
   return (
-    <div id="default-layout">
+    <div className="flex flex-col h-screen">
       <Header />
 
-      <main>
-        <b>I'm default layout. Here's an outlet</b>
+      <main className="container mx-auto flex-1 p-4">
         <Outlet />
       </main>
 
