@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 environment.ts
+
+todo.txt
